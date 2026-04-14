@@ -18,7 +18,7 @@ Deskly é uma plataforma que permite que colaboradores visualizem disponibilidad
 | Vitória Ferreira Leal |
 
 **Professor Tutor:** Caroline Rhaian da Silva Jandre  
-**Instituição:** — · Belo Horizonte, 2026
+**Instituição:** PUC Minas · Belo Horizonte, 2026
 
 ---
 
