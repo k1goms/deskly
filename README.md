@@ -88,7 +88,7 @@ deskly/
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/deskly.git
+git clone https://github.com/k1goms/deskly.git
 ```
 
 2. Acesse a pasta do projeto:
